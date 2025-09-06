@@ -1,0 +1,29 @@
+{
+  "name": "luxe-boutique-sessionoptions-fix2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "postinstall": "prisma generate --schema=./prisma/schema.prisma",
+    "db:push": "prisma db push --schema=./prisma/schema.prisma",
+    "db:seed": "node prisma/seed.cjs"
+  },
+  "dependencies": {
+    "next": "15.5.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "@prisma/client": "6.15.0",
+    "iron-session": "8.0.2",
+    "bcryptjs": "2.4.3"
+  },
+  "devDependencies": {
+    "typescript": "5.6.2",
+    "@types/node": "20.14.12",
+    "@types/react": "19.1.5",
+    "@types/react-dom": "19.1.5",
+    "prisma": "6.15.0"
+  }
+}
